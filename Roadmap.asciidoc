@@ -1,0 +1,20 @@
+This page contains the planned features/changes for the next releases.
+
+== v0.2
+
+. interactive: URL update
+
+== v0.3
+
+. OptionAttributes automatic validation
+. interactive mode: Add ability to change `filename`, `install_dir`.
+. interactive mode: Add ability to remove asset.
+. exe/mmi: Implement proper argument parsing.
+** Consider new parameter order (`mmi validate FILENAME` instead of `mmi FILENAME validate`).
+. Add `tags` property to assets.
+** Exclude/include tags when installing by flag (e.g. `mmi --tag +performance -t -client FILENAME`)
+** Consider making fabric modloader `install_type` dependent on tags.
+
+== Later
+
+* interactive mode: Use i18n for text.
